@@ -1,0 +1,157 @@
+.page-intro.course-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: center;
+}
+.course-intro h1 {
+  margin-top: 12px;
+  font-size: clamp(48px, 6vw, 80px);
+  white-space: normal;
+  text-wrap: balance;
+}
+.course-intro p {
+  width: auto;
+  font-size: clamp(17px, 1.55vw, 21px);
+}
+.course-intro .kicker {
+  font-size: 16px;
+}
+.announcement :is(h2, p, ul):first-child {
+  margin-top: 0;
+}
+.announcement :is(p, ul):last-child {
+  margin-bottom: 0;
+}
+#item-introduction.announcement p:first-child strong {
+  display: block;
+  font: 420 clamp(28px, 3vw, 42px)/1.14 var(--serif);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.announcement ul {
+  padding-left: 1.15em;
+}
+.announcement li + li {
+  margin-top: 0.85em;
+}
+.announcement .contacts button {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 760px) {
+  .page-intro.course-intro {
+    display: block;
+  }
+  .course-intro h1 {
+    font-size: clamp(38px, 11vw, 60px);
+  }
+}
+.course {
+  max-width: 915px;
+  margin: auto;
+}
+.course h1 {
+  margin: 18px 0 25px;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.course .lead {
+  font: 400 clamp(26px, 3vw, 36px)/1.24 var(--serif);
+  color: var(--blue);
+  max-width: 32ch;
+}
+.course section {
+  padding: 30px 0;
+  scroll-margin: 12px;
+}
+.course h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+.course p {
+  max-width: 66ch;
+  font-size: 19px;
+}
+.jump {
+  display: flex;
+  gap: 12px 24px;
+  text-transform: capitalize;
+  flex-wrap: wrap;
+  margin: 24px 0;
+  font-weight: 550;
+}
+.map {
+  line-height: 2.4;
+}
+.map a {
+  border-bottom: 1px dotted;
+}
+.unit h3 {
+  margin: 26px 0 14px;
+}
+.unit details {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 12px 0;
+}
+.unit summary small {
+  float: right;
+  color: var(--mute);
+  font-weight: 400;
+}
+.unit .date {
+  margin: 0 14px 0 5px;
+}
+.race {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+.race label {
+  display: grid;
+  grid-template-columns: 1fr 36px;
+  margin-top: 8px;
+  font-size: 16px;
+  gap: 3px 10px;
+}
+.race input {
+  width: 100%;
+  grid-column: 1;
+}
+.race output {
+  text-align: right;
+  grid-area: 1/2/3/3;
+  align-self: center;
+  font: 16px monospace;
+}
+.race small {
+  font-size: 15px;
+  color: var(--mute);
+}
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 12px;
+}
+#result {
+  background: var(--wash);
+  padding: 16px;
+}
+@media (max-width: 700px) {
+  .race {
+    display: block;
+  }
+  .unit summary small {
+    float: none;
+    display: block;
+    margin-left: 52px;
+  }
+  .course h1 {
+    font-size: 38px;
+  }
+  .course .lead {
+    font-size: 24px;
+  }
+}
